@@ -35,17 +35,45 @@
 <li><strong>Developer:</strong> SentienceGeneration Studios</li>
 <li><strong>App:</strong> Zompixel (Android, package <code>com.sentiencegeneration.zompixel</code>)</li>
 <li><strong>Contact:</strong> adamgrammatico@sentiencegenerationstudios.com</li>
-<li><strong>Effective date:</strong> December 3, 2026</li>
+<li><strong>Effective date:</strong> December 5, 2026</li>
 </ul>
 <p>This policy explains what information the Zompixel game ("the app", "we", "us") handles and why. We wrote it to be short and plain.</p>
 <h2>1. The short version</h2>
 <ul>
-<li>Zompixel has <strong>no ads, no in-app purchases, no chat and no analytics or crash-reporting SDKs</strong>.</li>
+<li>Zompixel has <strong>no in-app purchases and no chat</strong>. We do not run our own analytics or crash-reporting SDKs.</li>
+<li>The app shows ads from <strong>Google AdMob</strong> on the main menu: a banner, and an optional rewarded "gift box". That is the only part of the app that shares data with Google for advertising, as described below.</li>
 <li>We (SentienceGeneration Studios) <strong>do not run any servers for this game</strong> and do not collect, store or sell your personal information on our side.</li>
 <li>You can play fully offline without signing in. Signing in with Google is optional and is used only to give your local game profile a name.</li>
 <li>Your saves, settings, in-game currency ("Zombucks"), owned starter kits and daily-challenge progress are <strong>stored only on your device</strong>. Zombucks have no real-world value and are never bought with real money.</li>
 </ul>
-<h2>2. Sign in with Google (optional)</h2>
+<h2 id="advertising">2. Advertising (Google AdMob)</h2>
+<p>Zompixel shows ads from Google AdMob (the Google Mobile Ads SDK) on the main menu: a banner, and an optional rewarded "gift box" you can watch for 250 to 1,000 Zombucks (once every 20 minutes, up to 8 times a day). Watching the gift-box ad is optional; you can play without it.</p>
+<p>To show ads, measure them and prevent ad fraud, the Google Mobile Ads SDK built into the app automatically collects and shares the following with Google:</p>
+<table>
+<thead>
+<tr><th>Data</th><th>What it is</th><th>Why</th></tr>
+</thead>
+<tbody>
+<tr><td>Device identifiers</td><td>Android advertising ID and app set ID</td><td>Advertising, analytics, fraud prevention</td></tr>
+<tr><td>IP address</td><td>Your device's IP address, which can be used to estimate your general (approximate) location</td><td>Advertising (for example, serving ads for your region), fraud prevention</td></tr>
+<tr><td>App interactions</td><td>Things like app launches, ad taps and video views</td><td>Advertising, analytics</td></tr>
+<tr><td>Crash and diagnostic information</td><td>App and SDK performance and crash data, such as launch time, hang rate and energy use</td><td>Analytics, keeping ads working, fraud prevention</td></tr>
+</tbody>
+</table>
+<p>All of this data is encrypted in transit (TLS). Google processes it according to its own policies:</p>
+<ul>
+<li>How Google uses information from apps that use its services: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+<li>Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
+<li>Ads personalisation settings: <a href="https://adssettings.google.com">https://adssettings.google.com</a></li>
+</ul>
+<p><strong>Your choices</strong></p>
+<ul>
+<li>Where required (for example in the European Economic Area, the UK or Switzerland, and where US state privacy laws apply), the app shows Google's consent form (User Messaging Platform, UMP) before ads are shown. You can refuse personalised ads and still play; you may then see non-personalised or limited ads.</li>
+<li>To change your choice later in the app, open <strong>Settings → AD PRIVACY OPTIONS</strong> (this button appears where consent rules apply). You can also clear the app's storage (<strong>Settings → Apps → Zompixel → Storage → Clear storage</strong>) and reopen the app, and the consent message will appear again.</li>
+<li>You can reset or delete your Android advertising ID, or opt out of ads personalisation, in your device settings (<strong>Settings → Privacy → Ads</strong>, or <strong>Settings → Google → Ads</strong>, depending on your device).</li>
+</ul>
+<p>We do not use the advertising ID for anything other than the Google ads described here, and we don't combine it with any other data.</p>
+<h2>3. Sign in with Google (optional)</h2>
 <p>If you tap "Sign in with Google", the app uses Android's Credential Manager and Google Sign-In. Google shows its own account chooser and tells the app:</p>
 <table>
 <thead>
@@ -59,32 +87,33 @@
 </table>
 <p>You then choose a <strong>username</strong> (3 to 16 letters, numbers or underscores). This information is saved in a private file on your device (the app's own storage). It is <strong>not sent to us or to any other service</strong>, and the app does not show your username or email to other players. Google handles the sign-in itself under <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>.</p>
 <p>You can sign out at any time in Settings &gt; Account. Signing out removes the Google account ID, email, and username from the app's account file and keeps your local progress.</p>
-<h2>3. Data stored on your device</h2>
+<h2>4. Data stored on your device</h2>
 <ul>
 <li><strong>Game save:</strong> your world, character, inventory and progress.</li>
 <li><strong>Settings:</strong> volumes, camera zoom, character choice and similar options.</li>
 <li><strong>Account file:</strong> Zombucks, owned kits, daily-challenge progress and, if you signed in, the Google account details above.</li>
 </ul>
-<p>None of this leaves your device. The app has no cloud save.</p>
-<h2>4. Permissions</h2>
+<p>None of this leaves your device. The app has no cloud save. Advertising data collected by Google AdMob is described in <a href="#advertising">section 2</a>.</p>
+<h2>5. Permissions</h2>
 <ul>
-<li><strong>Internet:</strong> used only for Google sign-in and to open this policy in your browser if you tap "Privacy Policy" in the app.</li>
-<li>The app does not request your location, contacts, camera, microphone, photos or files.</li>
+<li><strong>Internet:</strong> used for Google sign-in, to show ads, and to open this policy in your browser if you tap "Privacy Policy" in the app.</li>
+<li>The app does not request your location, contacts, camera, microphone, photos or files. The Google Mobile Ads SDK declares standard install-time permissions it needs to work, including internet access, network state and the advertising ID permission (<code>AD_ID</code>).</li>
 </ul>
-<h2>5. Children</h2>
-<p>Zompixel contains cartoon-style zombie combat and is not designed for children under 13. We do not knowingly collect personal information from children, and because the app keeps your data only on your device, we never receive it.</p>
-<h2 id="data-deletion">6. Data retention and deletion</h2>
+<h2>6. Children</h2>
+<p>Zompixel contains cartoon-style zombie combat and is not designed for children under 13. We do not knowingly collect personal information from children. If you believe a child under 13 has used the app and personal information was collected through the ads SDK, contact us at adamgrammatico@sentiencegenerationstudios.com and we will help, including asking Google to delete it where possible.</p>
+<h2 id="data-deletion">7. Data retention and deletion</h2>
 <ul>
-<li><strong>On your device:</strong> everything above stays until you sign out (for the Google details), clear the app's storage in Android settings, or uninstall the app. Any of these deletes the data.</li>
+<li><strong>On your device:</strong> everything in section 4 stays until you sign out (for the Google details), clear the app's storage in Android settings, or uninstall the app. Any of these deletes the data.</li>
+<li><strong>Ads data:</strong> it is held by Google under Google's retention policies. Because we hold no personal data on our side, there is nothing for us to delete there. You can still contact us with any question and we'll point you to the right Google controls.</li>
 <li><strong>On our side:</strong> we hold no personal data, so there is nothing for us to delete. If you want to be sure, email us and we will confirm.</li>
 </ul>
-<h2>7. Security</h2>
-<p>We don't operate servers or store your data. The sign-in with Google travels over encrypted connections managed by Google and Android.</p>
-<h2>8. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR, UK GDPR or CCPA/CPRA), you may have the right to access, correct, delete or object to the processing of your personal data. Because we hold no personal data ourselves, you exercise most of these rights directly on your device or with Google. You can always contact us at adamgrammatico@sentiencegenerationstudios.com and we will reply within 30 days.</p>
-<h2>9. Changes to this policy</h2>
+<h2>8. Security</h2>
+<p>We don't operate servers or store your data. The sign-in with Google, and data sent by the ads SDK, travel over encrypted connections managed by Google and Android.</p>
+<h2>9. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR, UK GDPR or CCPA/CPRA), you may have the right to access, correct, delete or object to the processing of your personal data. Because we hold no personal data ourselves, you exercise most of these rights directly on your device, with the in-app privacy options, or with Google using the controls linked in <a href="#advertising">section 2</a>. You can always contact us at adamgrammatico@sentiencegenerationstudios.com and we will reply within 30 days.</p>
+<h2>10. Changes to this policy</h2>
 <p>If we change this policy, we'll update this page and the "Effective date" above. Significant changes will also be mentioned in the app's release notes.</p>
-<h2>10. Contact</h2>
+<h2>11. Contact</h2>
 <p>SentienceGeneration Studios, adamgrammatico@sentiencegenerationstudios.com</p>
     </article>
   </main>
